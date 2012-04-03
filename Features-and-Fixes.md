@@ -1,5 +1,6 @@
 ##Features
 (newest first)
+
 * New theme for tabs.
 * New hot-key to open up the popup menu.
 * Allows temporarily changing font size with the usual Ctrl+Mouse Wheel combo.
@@ -14,5 +15,6 @@
 
 ##Bug fixes
 (newest first)
+
 * Fixed a clipping issue that sometimes left stray lines on the console in programs that manipulate the screen buffer.
 * Re-adds the tray icon if Windows Explorer restarts, so you do not lose access to your Console window if it only had the tray icon.
