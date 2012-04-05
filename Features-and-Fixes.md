@@ -1,7 +1,7 @@
 ##Features
 (newest first)
 
-* New theme for tabs.
+* New theme for tabs with two different color styles (only selectable by changing flags in the code at the moment).  One is a simple set of mostly predefined colors, while the other changes colors to match your tab views (normal text color and background color or image).  The latter is currently the default style.
 * New hot-key to open up the popup menu.
 * Allows temporarily changing font size with the usual Ctrl+Mouse Wheel combo.
 * Enabled maximize and added some code to make it a little more usable than it was; still not perfect, though.  If you change any settings that would change the window size, you may need to unmaximize the window to fix it (especially if you changed something that made the window larger).
@@ -16,5 +16,6 @@
 ##Bug fixes
 (newest first)
 
+* Use color 0 instead of black to determine when to show the custom background.
 * Fixed a clipping issue that sometimes left stray lines on the console in programs that manipulate the screen buffer.
 * Re-adds the tray icon if Windows Explorer restarts, so you do not lose access to your Console window if it only had the tray icon.
