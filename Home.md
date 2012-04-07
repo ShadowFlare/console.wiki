@@ -1,2 +1,3 @@
+* [[Screenshots]]
 * [[Features and fixes]] available in my fork.
 * [[Known issues]] in my fork.
